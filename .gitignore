@@ -1,0 +1,5 @@
+# Exclude Maven output and local IDE settings.
+/target/
+/.idea/
+/.vscode/
+*.iml
